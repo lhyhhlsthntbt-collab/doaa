@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مودرن فاشون | عالم الموضة</title>
+    
+    <!-- ربط خطوط جوجل -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- ربط ملف التصميم CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <nav class="navbar">
+            <!-- الشعار -->
+            <div class="logo-container">
+                <img src="https://img.icons8.com/color/96/shopping-bag--v1.png" alt="شعار المتجر" class="logo-img">
+                <div class="logo">مودرن <span>فاشون</span></div>
+            </div>
+            <!-- القائمة -->
+            <ul class="nav-links">
+                <li><a onclick="showPage('home')" class="active" id="link-home">الرئيسية</a></li>
+                <li><a onclick="showPage('women')" id="link-women">النساء</a></li>
+                <li><a onclick="showPage('men')" id="link-men">الرجال</a></li>
+                <li><a onclick="showPage('kids')" id="link-kids">الأطفال</a></li>
+                <li><a onclick="showPage('contact')" id="link-contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main>
+
+        <!-- الصفحة 1: الرئيسية -->
+        <section id="home" class="page-section active-page">
+            <div class="hero">
+                <h1>اهلا وسهلا بكم في تسوق مودرن فاشون</h1>
+                <p>اكتشف أحدث صيحات الموضة العالمية بأسعار لا تقبل المنافسة</p>
+                <button class="cta-btn" onclick="showPage('women')">تسوقي الآن</button>
+            </div>
+            
+            <h2 class="section-title">عروض حصرية</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&q=80" alt="فستان" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">فستان صيفي مزهر</h3>
+                        <div class="price-box">
+                            <span class="product-price">$45.00</span>
+                            <span class="old-price">$90.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80" alt="تيشيرت" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">تيشيرت كلاسيك أبيض</h3>
+                        <div class="price-box">
+                            <span class="product-price">$25.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&q=80" alt="حقيبة" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">حقيبة جلدية فاخرة</h3>
+                        <div class="price-box">
+                            <span class="product-price">$120.00</span>
+                            <span class="old-price">$180.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1621252179027-94459d27d3ee?w=500&q=80" alt="طقم أطفال" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">طقم رياضي للأطفال</h3>
+                        <div class="price-box">
+                            <span class="product-price">$35.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الصفحة 2: النساء -->
+        <section id="women" class="page-section">
+            <h2 class="section-title">الأزياء النسائية</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1551488852-d814c0569d2d?w=500&q=80" alt="بلوزة" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">بلوزة حريرية</h3>
+                        <span class="product-price">$55.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1584370848010-d7cc6373f3f4?w=500&q=80" alt="بنطال" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">بنطال عالي الخصر</h3>
+                        <span class="product-price">$40.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&q=80" alt="جاكيت" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">جاكيت جلد</h3>
+                        <span class="product-price">$150.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500&q=80" alt="حذاء" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">حذاء كعب عالي</h3>
+                        <span class="product-price">$85.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الصفحة 3: الرجال -->
+        <section id="men" class="page-section">
+            <h2 class="section-title">أناقة الرجال</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500&q=80" alt="قميص" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">قميص رسمي أزرق</h3>
+                        <span class="product-price">$60.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=500&q=80" alt="بدلة" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">بدلة كلاسيكية</h3>
+                        <span class="product-price">$299.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1617137968427-b5742155d77f?w=500&q=80" alt="جاكيت" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">جاكيت شتوي</h3>
+                        <span class="product-price">$110.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500&q=80" alt="حذاء" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">سنيكرز رياضي</h3>
+                        <span class="product-price">$95.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الصفحة 4: الأطفال -->
+        <section id="kids" class="page-section">
+            <h2 class="section-title">عالم الأطفال</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500&q=80" alt="فستان طفلة" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">فستان سهرة</h3>
+                        <span class="product-price">$40.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1503944168869-2d1b3620b5b6?w=500&q=80" alt="تيشيرت" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">تيشيرت بطابع مرئي</h3>
+                        <span class="product-price">$20.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1621251557797-2c698d099812?w=500&q=80" alt="حذاء" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">حذاء رياضي مريح</h3>
+                        <span class="product-price">$30.00</span>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1620799140408-ed5341cd2431?w=500&q=80" alt="قميص" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">قميص صيفي</h3>
+                        <span class="product-price">$22.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- الصفحة 5: تواصل معنا -->
+        <section id="contact" class="page-section">
+            <h2 class="section-title">تواصل معنا</h2>
+            
+            <div class="contact-banner">
+                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1200&q=80" alt="خدمة العملاء">
+                <div class="contact-banner-text">نحن هنا لخدمتك</div>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>معلومات الاتصال</h3>
+                    <p>نحن هنا للإجابة على جميع استفساراتكم. لا تترددوا في التواصل معنا عبر الوسائل التالية:</p>
+                    <br>
+                    <p><span class="icon">📍</span> شارع الموضة، مبنى 45، نيويورك، USA</p>
+                    <p><span class="icon">📞</span> +1 234 567 890</p>
+                    <p><span class="icon">✉️</span> support@modernfashion.com</p>
+                    <p><span class="icon">⏰</span> من الساعة 9 صباحاً حتى 9 مساءً</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?w=600&q=80" alt="مكتبنا" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;">
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('شكراً لتواصلك معنا! سنرد عليك قريباً.');">
+                        <label style="display:block; margin-bottom: 10px; font-weight: bold;">الاسم الكامل</label>
+                        <input type="text" placeholder="أدخل اسمك هنا" required>
+
+                        <label style="display:block; margin-bottom: 10px; font-weight: bold;">البريد الإلكتروني</label>
+                        <input type="email" placeholder="example@email.com" required>
+
+                        <label style="display:block; margin-bottom: 10px; font-weight: bold;">الرسالة</label>
+                        <textarea rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+
+                        <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- أزرار التحكم -->
+    <aside class="accessibility-bar">
+        <button class="a11y-btn" onclick="changeFontSize(1)" title="تكبير الخط">A+</button>
+        <button class="a11y-btn" onclick="changeFontSize(-1)" title="تصغير الخط">A-</button>
+        <button class="a11y-btn" onclick="toggleContrast()" title="تباين الألوان">👁</button>
+    </aside>
+
+    <footer>
+        <div class="footer-icons">
+            <img src="https://img.icons8.com/fluency/96/facebook-new.png" alt="فيسبوك">
+            <img src="https://img.icons8.com/fluency/96/instagram-new.png" alt="انستقرام">
+            <img src="https://img.icons8.com/fluency/96/twitter.png" alt="تويتر">
+        </div>
+    </footer>
+
+    <!-- ربط ملف الجافاسكريبت JS -->
+    <script src="script.js"></script>
+</body>
+</html>
